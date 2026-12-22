@@ -13,7 +13,7 @@ This portfolio documents a structured progression from ML foundations to robotic
 - **2026: Deep Learning & Computer Vision**
 - **2026: Industrial Vision** (Smart Inspection, completed December 2026)
 - **Next: Autonomous Mobile Robot** (in preparation, starting January 2027)
-- **2027-2030:** Engineering degree through an apprenticeship (planned): robotics software, C++ and ROS 2 on real robots
+- **From Sept 2027:** Master's-level degree through an apprenticeship (planned): robotics software, C++ and ROS 2 on real robots
 
 ## Projects
 
@@ -25,7 +25,7 @@ This portfolio documents a structured progression from ML foundations to robotic
 | 2026      | CNN CIFAR-10: Advanced Vision                                | Completed | PyTorch, Transfer Learning, ResNet18                                        | Work on real-image classification, transfer learning, and performance improvement                                        | [Repository](https://github.com/dhesdin/cnn-cifar-10)                |
 | 2026      | Smart Inspection Edge Platform: Industrial Vision            | Completed (December 2026) | PyTorch, FastAPI, Streamlit, Docker Compose, GitHub Actions                 | Re-implement PaDiM and STFPM from scratch on MVTec AD and serve them through an API and a dashboard                      | [Repository](https://github.com/dhesdin/smart-inspection-edge-platform) |
 | Next      | Autonomous Mobile Robot                                      | In preparation (starting January 2027) | C++, ROS 2, 2D LiDAR, slam_toolbox, Nav2                                    | V1: ROS 2 and a 2D LiDAR in simulation, mapping and navigation with existing building blocks (slam_toolbox, Nav2). V2: camera perception written from scratch: calibration, stereo depth, point clouds, visual odometry. | Coming soon                                                          |
-| 2027-2030 | Engineering degree through an apprenticeship                 | Planned   | C++, ROS 2                                                                  | Robotics software, C++ and ROS 2 on real robots                                                                          | To be defined                                                        |
+| From Sept 2027 | Master's-level degree through an apprenticeship              | Planned   | C++, ROS 2                                                                  | Robotics software, C++ and ROS 2 on real robots                                                                          | To be defined                                                        |
 
 ## Current Focus
 
@@ -78,7 +78,7 @@ This portfolio is built around a concrete technical and career target:
 
 - **2026**: Industrial computer vision (Smart Inspection, completed December 2026)
 - **Next**: Autonomous mobile robot (C++, ROS 2, simulation first), in preparation (starting January 2027)
-- **2027-2030**: Engineering degree through an apprenticeship (planned): robotics software, C++ and ROS 2 on real robots
+- **From Sept 2027**: Master's-level degree through an apprenticeship (planned): robotics software, C++ and ROS 2 on real robots
 - **2030+**: Robotics Software Engineer (C++, ROS 2)
 
 ## Status

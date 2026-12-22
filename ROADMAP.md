@@ -64,7 +64,7 @@
 
 ---
 
-## 2027-2030: Engineering Degree (Apprenticeship)
+## From Sept 2027: Master's-Level Degree (Apprenticeship)
 
-- **Status:** Planned (target: Sept 2027 to Sept 2030)
+- **Status:** Planned (target: from Sept 2027)
 - **Focus:** robotics software, C++ and ROS 2 on real robots
