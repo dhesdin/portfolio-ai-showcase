@@ -1,15 +1,17 @@
-# AI Roadmap 2025–2029
+# Roadmap 2025-2030
 
-## 2025 — ML Foundations
+**Goal:** Robotics Software Engineer (C++, ROS 2) who develops, integrates and validates AI on real robots.
 
-### Titanic — Classification
+## 2025: ML Foundations
+
+### Titanic: Classification
 
 - **Status:** Completed
 - **Objective:** Build a reproducible classification pipeline from baseline to improved model.
 - **Stack:** Pandas, Scikit-Learn
 - **Deliverables:** Pipeline, metrics (Precision / Recall / F1), model comparison.
 
-### House Prices — Regression
+### House Prices: Regression
 
 - **Status:** Completed
 - **Objective:** Build a regression project with error analysis and integrated ML industrialization.
@@ -18,32 +20,29 @@
 
 ---
 
-## 2026 — Deep Learning & Industrial Vision
+## 2026: Deep Learning & Industrial Vision
 
-### CNN MNIST — Deep Learning Vision
+### CNN MNIST: Deep Learning Vision
 
 - **Status:** Completed
 - **Objective:** Learn CNN fundamentals and master stable training.
 - **Stack:** PyTorch, torchvision
 - **Deliverables:** Notebook, training curves, short report on overfitting and augmentation.
 
-### CNN CIFAR-10 — Advanced Vision
+### CNN CIFAR-10: Advanced Vision
 
 - **Status:** Completed
 - **Objective:** Increase complexity with real-image classification using transfer learning and fine-tuning strategies.
 - **Stack:** PyTorch, torchvision, ResNet18
 - **Deliverables:** 3 comparative runs (41% → 95.5% accuracy), fine-tuning strategy analysis, dynamic comparison report, training curves, overfitting detection and analysis.
 
-## 2026: Industrial Vision & Edge AI
+## 2026: Industrial Vision
 
-### Smart Inspection Edge Platform: Industrial Vision & Edge AI
+### Smart Inspection Edge Platform: Industrial Vision
 
-- **Status:** Phase 1 completed (December 2026), Phase 2 on hold
+- **Status:** Completed (December 2026)
 - **Repository:** [smart-inspection-edge-platform](https://github.com/dhesdin/smart-inspection-edge-platform)
-- **Positioning:** First step toward embodied AI, focused on the perception and real-time deployment layer of an industrial intelligent system.
-
-#### Phase 1: Software Platform (completed, December 2026)
-
+- **Positioning:** First step toward robotics software, focused on the perception layer of an industrial system.
 - **Objective:** Build an anomaly detection application for industrial components.
 - **Dataset:** MVTec AD
 - **Stack:** PyTorch, FastAPI, Streamlit, Docker Compose, GitHub Actions
@@ -52,11 +51,6 @@
 - **Results on `bottle`:** image AUROC 1.000 for STFPM, 0.994 for PaDiM.
 - **GPU throughput (RTX 3070 Ti, batch 1):** PaDiM ~582 FPS, STFPM ~456 FPS.
 
-#### Phase 2: Edge AI Deployment (on hold)
-
-- **Objective:** Optimize and deploy the inspection model on embedded hardware for real-time inference.
-- **Stack:** ONNX, TensorRT (C++), Jetson
-
 ---
 
 ## Next: Mobile Robotics
@@ -64,23 +58,13 @@
 ### Autonomous Mobile Robot
 
 - **Status:** In preparation (starting January 2027)
-- **V1:** ROS2 and a 2D LiDAR in simulation, mapping and navigation with existing building blocks (slam_toolbox, Nav2).
+- **V1:** ROS 2 and a 2D LiDAR in simulation, mapping and navigation with existing building blocks (slam_toolbox, Nav2).
 - **V2:** camera perception written from scratch: calibration, stereo depth, point clouds, visual odometry.
-- **Stack:** ROS2, 2D LiDAR, slam_toolbox, Nav2
+- **Stack:** C++, ROS 2, 2D LiDAR, slam_toolbox, Nav2
 
 ---
 
-## 2028: Engineering Degree & Capstone Preparation
+## 2027-2030: Engineering Degree (Apprenticeship)
 
-- **Status:** Planned
-- **Context:** Engineering degree through an apprenticeship (target: Sept 2027 to Sept 2030), focused on perception and robotics.
-- **Objective:** Deepen computer vision, perception, and 3D/spatial perception while preparing the final robotics/perception capstone.
-- **Deliverables:** Academic projects, research notes, technical reports, architecture draft, and capstone topic definition.
-
-## 2029 — Robotics Capstone
-
-### Collaborative Robot Perception Platform
-
-- **Status:** Planned
-- **Objective:** Build a robotics-oriented assistant combining perception, multimodal AI, and edge inference in real time.
-- **Stack:** PyTorch, ONNX, ROS2 (incl. one critical node in C++), Computer Vision, Multimodal AI, FastAPI, Docker Compose, Jetson
+- **Status:** Planned (target: Sept 2027 to Sept 2030)
+- **Focus:** robotics software, C++ and ROS 2 on real robots
